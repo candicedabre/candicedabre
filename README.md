@@ -10,11 +10,13 @@ I'm an Information Technology graduate with an interest in building technology-d
 - 🤖 Exploring Machine Learning and Data Analytics
 - ☁️ Oracle Cloud Infrastructure Generative AI Certified
 
-### Technical Skills
-- **Languages:** Python, Java, SQL
-- **Libraries:** Pandas, NumPy, Scikit-learn, NLTK, TextBlob
-- **Database:** MySQL
-- **Interests:** AI, Machine Learning, Data Analytics
+
+## 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,js,git,github" />
+</p>
+
 
 ### Projects
 - **FinSight:** Financial data analysis and AI-powered insights.
