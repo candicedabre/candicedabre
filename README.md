@@ -19,8 +19,8 @@ I'm an Information Technology graduate with an interest in building technology-d
 
 
 ### Projects
-- **FinSight:** Financial data analysis and AI-powered insights.
-- **Roadscan:** Project showcase coming soon.
+- **FinSight:** An AI-powered financial analysis platform that provides market insights and sentiment analysis using Python and machine learning..
+- **Roadscan:** A vehicle license plate detection and recognition system built using Python, YOLOv8 and OpenCV.
 
 ### Let's Connect!
 Always open to learning, collaborating and building new things!
