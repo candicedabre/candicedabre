@@ -14,7 +14,7 @@ I'm an Information Technology graduate with an interest in building technology-d
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,js,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,js,git,github" />
 </p>
 
 
